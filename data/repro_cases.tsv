@@ -1,0 +1,9 @@
+# name	reading	expected	particle_start_friendly
+particle_start_ha	はてんき	は天気	true
+particle_start_kara	からいく	から行く	true
+particle_start_wo	をへんかん	を変換	true
+basic_sentence	きょうはてんき	今日は天気	true
+kansai_honma	ほんまやねん	ほんまやねん	true
+kansai_akan	あかんやわ	あかんやわ	true
+kansai_chau	ちゃうやな	ちゃうやな	true
+kansai_ookini	おおきに	おおきに	true
