@@ -1,0 +1,62 @@
+diff --git a/src/mac/English.lproj/InfoPlist.strings b/src/mac/English.lproj/InfoPlist.strings
+index 74f6fc7..688e9db 100644
+--- a/src/mac/English.lproj/InfoPlist.strings
++++ b/src/mac/English.lproj/InfoPlist.strings
+@@ -1,9 +1,9 @@
+ /* Localized versions of Info.plist keys */
+ 
+-CFBundleName = "${CF_BUNDLE_NAME_EN}";
++CFBundleName = "DRAFT";
+ NSHumanReadableCopyright = "${NS_HUMAN_READABLE_COPYRIGHT}";
+-com.apple.inputmethod.Japanese = "Hiragana (${INPUT_MODE_ANNOTATION})";
+-com.apple.inputmethod.Japanese.Katakana = "Katakana (${INPUT_MODE_ANNOTATION})";
+-com.apple.inputmethod.Japanese.HalfWidthKana = "Half-width Katakana (${INPUT_MODE_ANNOTATION})";
+-com.apple.inputmethod.Japanese.FullWidthRoman = "Full-width Alphanumeric (${INPUT_MODE_ANNOTATION})";
+-com.apple.inputmethod.Roman = "Alphanumeric (${INPUT_MODE_ANNOTATION})";
++com.apple.inputmethod.Japanese = "Hiragana (DRAFT)";
++com.apple.inputmethod.Japanese.Katakana = "Katakana (DRAFT)";
++com.apple.inputmethod.Japanese.HalfWidthKana = "Half-width Katakana (DRAFT)";
++com.apple.inputmethod.Japanese.FullWidthRoman = "Full-width Alphanumeric (DRAFT)";
++com.apple.inputmethod.Roman = "Alphanumeric (DRAFT)";
+diff --git a/src/mac/Info.plist b/src/mac/Info.plist
+index e00dd93..8999c11 100644
+--- a/src/mac/Info.plist
++++ b/src/mac/Info.plist
+@@ -5,7 +5,7 @@
+ 	<key>CFBundleDevelopmentRegion</key>
+ 	<string>Japanese</string>
+ 	<key>CFBundleDisplayName</key>
+-	<string>${PRODUCT_NAME}</string>
++	<string>DRAFT</string>
+ 	<key>CFBundleExecutable</key>
+ 	<string>${EXECUTABLE_NAME}</string>
+ 	<key>CFBundleIconFile</key>
+@@ -15,7 +15,7 @@
+ 	<key>CFBundleInfoDictionaryVersion</key>
+ 	<string>6.0</string>
+ 	<key>CFBundleName</key>
+-	<string>${PRODUCT_NAME}</string>
++	<string>DRAFT</string>
+ 	<key>CFBundlePackageType</key>
+ 	<string>APPL</string>
+ 	<key>CFBundleVersion</key>
+diff --git a/src/mac/Japanese.lproj/InfoPlist.strings b/src/mac/Japanese.lproj/InfoPlist.strings
+index f1d572d..185756b 100644
+--- a/src/mac/Japanese.lproj/InfoPlist.strings
++++ b/src/mac/Japanese.lproj/InfoPlist.strings
+@@ -1,9 +1,9 @@
+ /* Localized versions of Info.plist keys */
+ 
+-CFBundleName = "${CF_BUNDLE_NAME_JA}";
++CFBundleName = "DRAFT";
+ NSHumanReadableCopyright = "${NS_HUMAN_READABLE_COPYRIGHT}";
+-com.apple.inputmethod.Japanese = "ひらがな (${INPUT_MODE_ANNOTATION})";
+-com.apple.inputmethod.Japanese.Katakana = "カタカナ (${INPUT_MODE_ANNOTATION})";
+-com.apple.inputmethod.Japanese.HalfWidthKana = "半角カナ (${INPUT_MODE_ANNOTATION})";
+-com.apple.inputmethod.Japanese.FullWidthRoman = "全角英数 (${INPUT_MODE_ANNOTATION})";
+-com.apple.inputmethod.Roman = "英数 (${INPUT_MODE_ANNOTATION})";
++com.apple.inputmethod.Japanese = "ひらがな (DRAFT)";
++com.apple.inputmethod.Japanese.Katakana = "カタカナ (DRAFT)";
++com.apple.inputmethod.Japanese.HalfWidthKana = "半角カナ (DRAFT)";
++com.apple.inputmethod.Japanese.FullWidthRoman = "全角英数 (DRAFT)";
++com.apple.inputmethod.Roman = "英数 (DRAFT)";
